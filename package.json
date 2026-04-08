@@ -1,0 +1,22 @@
+{
+  "name": "statsy",
+  "version": "1.0.0",
+  "description": "Get stats about all your published packages",
+  "license": "MIT",
+  "author": "FusionFroze",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.3.2",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "conf": "^15.1.0",
+    "text-table": "^0.2.0"
+  },
+  "bin": {
+    "statsy": "index.js"
+  }
+}
