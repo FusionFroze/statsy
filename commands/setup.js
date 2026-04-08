@@ -9,10 +9,6 @@ async function takeInput() {
     message: "Enter your NPM username:",
     required: true,
   });
-  const githubUsername = await input({
-    message: "Enter your GitHub username:",
-    required: true,
-  });
   const githubToken = await password({
     message: "Enter your Github access token:",
     required: true,
@@ -21,7 +17,6 @@ async function takeInput() {
 
   const config = {
     npmUsername: npmUsername,
-    githubUsername: githubUsername,
     githubToken: githubToken,
   };
 

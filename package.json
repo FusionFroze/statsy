@@ -1,7 +1,7 @@
 {
   "name": "statsy",
   "version": "1.0.0",
-  "description": "Get stats about all your published packages",
+  "description": "Get stats about the npm packages maintained by you in your terminal",
   "license": "MIT",
   "author": "FusionFroze",
   "type": "module",

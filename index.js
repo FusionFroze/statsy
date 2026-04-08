@@ -3,6 +3,7 @@
 import { program } from "commander";
 import showStats from "./lib/showStats.js";
 import setup from "./commands/setup.js";
+import table from "text-table";
 
 program
   .command("setup")
@@ -10,7 +11,7 @@ program
   .action(setup);
 
 program
-  .argument("[package_name]", "name of the package", "all")
+  .argument("[package_name]", "name of the package", undefined)
   .option("-v, --version", "current version of the package")
   .option(
     "-s, --stars",
@@ -23,11 +24,15 @@ program
   .option("-d, --downloads", "download count of the package from npm registry")
   .addHelpText(
     "after",
-    `\nExample usage:
-  statsy\t(all packages, all stats)
-  statsy --downloads\t(only download count for all packages)
-  statsy example\t(all stats only for package named 'example')
-  statsy example --downloads\t(only download count for package named 'example')`,
+    `\nExample usage:\n${table([
+      ["  statsy", "(all packages, all stats)"],
+      ["  statsy -d", "(only download count for all packages)"],
+      ["  statsy example", "(all stats only for package named 'example')"],
+      [
+        "  statsy example -d -s",
+        "(only download and star count for package named 'example')",
+      ],
+    ])}\n`,
   )
   .action((package_name, options) => {
     showStats(package_name, options);
