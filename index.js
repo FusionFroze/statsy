@@ -4,11 +4,14 @@ import { program } from "commander";
 import showStats from "./lib/showStats.js";
 import setup from "./commands/setup.js";
 import table from "text-table";
+import reset from "./commands/reset.js";
 
 program
   .command("setup")
   .description("setup your credentials for fetching package information")
   .action(setup);
+
+program.command("reset").description("reset your credentials").action(reset);
 
 program
   .argument("[package_name]", "name of the package", undefined)

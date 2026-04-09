@@ -1,5 +1,5 @@
 {
-  "name": "statsy",
+  "name": "@fusionfroze/statsy",
   "version": "1.0.0",
   "description": "Get stats about the npm packages maintained by you in your terminal",
   "license": "MIT",
@@ -18,5 +18,19 @@
   },
   "bin": {
     "statsy": "index.js"
+  },
+  "keywords": [
+    "statsy",
+    "cli",
+    "package",
+    "terminal"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FusionFroze/statsy"
+  },
+  "homepage": "https://github.com/FusionFroze/statsy/#readme",
+  "bugs": {
+    "url": "https://github.com/FusionFroze/statsy/issues"
   }
 }

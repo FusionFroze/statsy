@@ -11,7 +11,6 @@ async function takeInput() {
   });
   const githubToken = await password({
     message: "Enter your Github access token:",
-    required: true,
     mask: true,
   });
 
