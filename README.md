@@ -6,10 +6,11 @@ Get basic stats about public **npm** packages maintained by you, in your termina
 
 **Prerequisite:** Node.js v18+
 
-<!-- **Install Globally:**
+**Install Globally:**
+
 ```shell
 Publication to NPM registry is pending
-``` -->
+```
 
 **For Local Development:**
 
