@@ -1,6 +1,6 @@
 {
   "name": "@fusionfroze/statsy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Get stats about the npm packages maintained by you in your terminal",
   "license": "MIT",
   "author": "FusionFroze",
