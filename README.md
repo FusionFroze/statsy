@@ -9,7 +9,7 @@ Get basic stats about public **npm** packages maintained by you, in your termina
 **Install Globally:**
 
 ```shell
-Publication to NPM registry is pending
+$ npm i -g @fusionfroze/statsy
 ```
 
 **For Local Development:**
