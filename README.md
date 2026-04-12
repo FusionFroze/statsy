@@ -1,6 +1,6 @@
 # Statsy
 
-Get basic stats about public NPM packages maintained by you, in your terminal.
+Get basic stats about public **npm** packages maintained by you, in your terminal.
 
 ## Installation
 
@@ -50,7 +50,6 @@ Options:
   -s, --stars      star count on the repository of the package on github
   -i, --issues     issue count on the repository of the package on github
   -d, --downloads  download count of the package from npm registry
-  -h, --help       display help for command
 ```
 
 You can run the command in four ways -
@@ -85,7 +84,7 @@ $ statsy examplePackage -d
 
 Shows only the download count for a single specified package.
 
-### Reseting your credentials
+### Resetting your credentials
 
 To delete/reset your credentials, run -
 
